@@ -176,7 +176,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .team h2{margin-bottom:32px}
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
 .person{display:grid;grid-template-columns:96px minmax(0,1fr);gap:22px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px}
-.photo{width:96px;height:96px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:600 30px Outfit,sans-serif;letter-spacing:1px}
+.photo{width:96px;height:96px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:600 30px Outfit,sans-serif;letter-spacing:1px;object-fit:cover}
 .person h3{margin-bottom:4px}
 .oab{font-size:14px;font-weight:600;color:var(--brass);margin:0 0 12px}
 .person p{margin:0;color:var(--soft)}
@@ -188,7 +188,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 <h2>Os advogados</h2>
 <div class="people">
 <article class="person">
-<div class="photo" aria-hidden="true">OM</div>
+<img class="photo" src="oswaldo.jpg" alt="Foto de Oswaldo Müller de Tarso Pizza" width="96" height="96" loading="lazy">
 <div>
 <h3>Oswaldo Müller de Tarso Pizza</h3>
 <p class="oab">OAB/SP 268.312</p>
@@ -273,13 +273,14 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 <section class="band media" id="midia">
 <div class="wrap">
 <div class="video" id="tv">
-<div><div class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div><b>Entrevista à TV Itapê</b><br><small>O vídeo do YouTube aparece aqui no site publicado.</small></div>
+<div><div class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div><b>Telescópio · A Justiça no Brasil</b><br><small>TV Itapê</small></div>
+<iframe src="https://www.youtube-nocookie.com/embed/5PyLEB5vWVM?start=615" title="Programa Telescópio, TV Itapê: A Justiça no Brasil" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 <div>
 <span class="tag">Na mídia</span>
 <h2>Entrevistas e participações</h2>
-<p>Participação no programa da TV Itapê, em Itapetininga, falando sobre temas jurídicos de interesse da comunidade.</p>
-<p class="todo" style="margin:0">Link do vídeo a incluir.</p>
+<p>Participação no programa Telescópio, da TV Itapê, em Itapetininga, sobre o tema &quot;A Justiça no Brasil&quot; (26/11/2026).</p>
+<a class="btn" href="https://www.youtube.com/watch?v=5PyLEB5vWVM&amp;t=615s">Assistir no YouTube</a>
 </div>
 </div>
 <div class="wrap ig" style="display:block">
@@ -306,14 +307,15 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 <p>Atendimento com hora marcada na sede, em Avaré. Para Angatuba e Itapetininga, consulte disponibilidade por telefone.</p>
 <div class="cta">
 <a class="btn" style="background:#fff;color:#6b1c2c" href="tel:+551437326496">Ligar: (14) 3732-6496</a>
+<a class="btn" style="background:var(--brass);color:#1d1a1b" href="https://wa.me/5514991099591">WhatsApp: (14) 99109-9591</a>
 <a class="btn" style="border-color:rgba(255,255,255,.5);color:#fff" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bahia%2C+1571%2C+Avar%C3%A9+-+SP">Abrir no mapa</a>
 </div>
 </div>
 <dl class="info">
 <div><dt>Endereço</dt><dd>Rua Bahia, 1571 · Avaré/SP</dd></div>
 <div><dt>Telefone</dt><dd><a href="tel:+551437326496">(14) 3732-6496</a></dd></div>
-<div><dt>WhatsApp</dt><dd class="pending">número a incluir</dd></div>
-<div><dt>E-mail</dt><dd class="pending">a incluir (sugestão: contato@mmulleradvogados.com.br)</dd></div>
+<div><dt>WhatsApp</dt><dd><a href="https://wa.me/5514991099591">(14) 99109-9591</a></dd></div>
+<div><dt>E-mail</dt><dd><a href="mailto:oswaldomtp@hotmail.com">oswaldomtp@hotmail.com</a></dd></div>
 <div><dt>Horário</dt><dd class="pending">a incluir</dd></div>
 <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/oswaldomullertp/">@oswaldomullertp</a></dd></div>
 </dl>
