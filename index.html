@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macedo Amaral &amp; Müller Piza Advogados</title>
+<meta name="claude:search" content="Site institucional de um escritório de advocacia do interior paulista, com áreas de atuação, apresentação dos advogados, aviso contra golpes, artigos, entrevistas em vídeo, feed do Instagram e dados de contato. Página única em tons vinho e branco, com um mapa ilustrado das cidades atendidas. Também chamado de página do escritório ou site de advogado.">
+<meta name="description" content="Escritório de advocacia em Avaré/SP, com atendimento em Avaré, Angatuba e Itapetininga. Direito de Família, Previdenciário, Cível, Trabalhista e Execução.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, sereno, de confiança — escritório do interior, não agência.
+   IDEA: a placa e o papel timbrado do escritório; a região como território de atuação.
+   PICTURE: mapa ilustrado em camadas ligando Avaré (sede), Angatuba e Itapetininga.
+   COLOUR and TYPE: vinho de capa de código, branco, latão como acento; Outfit (geométrica, parente da Century Gothic) + Figtree.
+   LAYOUT: faixa vinho de ponta a ponta no topo, seções brancas, rodapé vinho. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1d1a1b,#efe9ea);--soft:light-dark(#5b5456,#b9afb2);--wine:light-dark(#6b1c2c,#3a0f19);--wine2:light-dark(#8a2a3e,#5a1a28);--brass:light-dark(#a8741f,#d9a54a);--line:light-dark(#e6e0e1,#2e2629);--card:light-dark(#faf7f7,#1c1719)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Figtree,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:600}h3{font-size:20px;font-weight:600}
+a{color:inherit}.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--wine);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.15;margin-right:auto}
+.brand b{font-family:Outfit,sans-serif;font-weight:600;font-size:19px}.brand span{font-size:13px;opacity:.8}
+.nav{display:flex;gap:22px;flex-wrap:wrap}.nav a{text-decoration:none;font-size:15px;opacity:.9;padding:10px 0}.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.top .btn{background:#fff;color:#6b1c2c;min-height:44px}
+@media(max-width:860px){.nav{display:none}}
+@media(max-width:480px){.brand span{display:none}.top .btn{padding:0 16px}}
+</style>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#inicio"><b>Macedo Amaral &amp; Müller Piza</b><span>Advogados · Avaré/SP</span></a>
+<nav class="nav" aria-label="Seções">
+<a href="#areas">Áreas de atuação</a><a href="#advogados">Advogados</a><a href="#artigos">Artigos</a><a href="#midia">Na mídia</a><a href="#contato">Contato</a>
+</nav>
+<a class="btn" href="tel:+551437326496" aria-label="Ligar para (14) 3732-6496">(14) 3732-6496</a>
+</div>
+</header>
+
+<style>
+.hero{background:var(--wine);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(34px,4.6vw,52px);font-weight:600;margin-bottom:18px}
+.hero p{font-size:18px;max-width:34em;color:rgba(255,255,255,.88);margin:0 0 28px}
+.hero .copy{padding-bottom:clamp(36px,5vw,72px)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .a{background:var(--brass);color:#1d1a1b}.cta .b{border-color:rgba(255,255,255,.5);color:#fff}
+.cities{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:14px;color:rgba(255,255,255,.8)}
+.cities span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--brass);margin-right:8px;vertical-align:1px}
+.map{position:relative;aspect-ratio:6/4.6;align-self:stretch;min-height:300px}
+.map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:8px}.map{min-height:260px}}
+</style>
+<section class="band hero" id="inicio">
+<div class="wrap">
+<div class="copy">
+<h1>Advocacia próxima de você, em Avaré e região</h1>
+<p>Orientação jurídica clara em direito de família, previdenciário, cível e trabalhista, com atendimento em Avaré, Angatuba e Itapetininga.</p>
+<div class="cta">
+<a class="btn a" href="tel:+551437326496">Ligar: (14) 3732-6496</a>
+<a class="btn b" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bahia%2C+1571%2C+Avar%C3%A9+-+SP">Como chegar</a>
+</div>
+<div class="cities" aria-label="Cidades atendidas"><span>Avaré (sede)</span><span>Angatuba</span><span>Itapetininga</span></div>
+</div>
+<div class="map">
+<svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Mapa ilustrado da região: Avaré a noroeste, ligada por estrada a Angatuba e Itapetininga">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a2a3e"/><stop offset="1" stop-color="#6b1c2c"/></linearGradient>
+<linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a4475a"/><stop offset="1" stop-color="#7a2638"/></linearGradient>
+<linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4eeee"/><stop offset="1" stop-color="#e4d9da"/></linearGradient>
+<linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1eaeb"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8c27a"/><stop offset="1" stop-color="#e8c27a" stop-opacity="0"/></radialGradient>
+<g id="pin"><ellipse cx="0" cy="2" rx="11" ry="4" fill="#000" opacity=".18"/><path d="M0 0c-9-12-15-19-15-27a15 15 0 0 1 30 0c0 8-6 15-15 27z" fill="#6b1c2c"/><path d="M0 -42a15 15 0 0 1 13 8" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/><circle cx="0" cy="-27" r="6" fill="#fff"/></g>
+<g id="tree"><ellipse cx="0" cy="1" rx="7" ry="2.5" fill="#000" opacity=".15"/><rect x="-1.5" y="-10" width="3" height="10" fill="#6d5148"/><circle cx="0" cy="-16" r="9" fill="#5e8a62"/><circle cx="-3" cy="-19" r="4" fill="#7ea77f"/></g>
+</defs>
+<rect width="600" height="460" fill="url(#sky)"/>
+<circle cx="470" cy="110" r="90" fill="url(#sun)" opacity=".55"/>
+<circle cx="470" cy="110" r="26" fill="#e8c27a" opacity=".9"/>
+<path d="M0 230 C120 180 220 210 320 190 S520 150 600 175 V460 H0z" fill="url(#h1)"/>
+<path d="M0 230 C120 180 220 210 320 190 S520 150 600 175" stroke="#c0697a" stroke-width="2" fill="none" opacity=".6"/>
+<path d="M0 300 C140 262 250 290 360 270 S540 238 600 252 V460 H0z" fill="url(#h2)"/>
+<path d="M0 300 C140 262 250 290 360 270 S540 238 600 252" stroke="#fff" stroke-width="2" fill="none"/>
+<path d="M0 372 C150 344 300 366 430 350 S560 336 600 340 V460 H0z" fill="url(#h3)"/>
+<g stroke="#d8cbcd" stroke-width="1.2" opacity=".9"><path d="M40 330 L170 316"/><path d="M60 345 L210 330"/><path d="M380 305 L520 292"/><path d="M400 318 L560 304"/></g>
+<path d="M120 286 C200 300 250 340 300 360 S430 392 500 380" stroke="#b3a3a6" stroke-width="16" fill="none" stroke-linecap="round" opacity=".55"/>
+<path d="M120 286 C200 300 250 340 300 360 S430 392 500 380" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M120 286 C200 300 250 340 300 360 S430 392 500 380" stroke="#c9a15a" stroke-width="2" fill="none" stroke-dasharray="10 10"/>
+<use href="#tree" x="70" y="318"/><use href="#tree" x="88" y="324"/><use href="#tree" x="230" y="300"/><use href="#tree" x="372" y="330"/><use href="#tree" x="540" y="350"/><use href="#tree" x="556" y="356"/><use href="#tree" x="190" y="420"/><use href="#tree" x="420" y="430"/>
+<use href="#pin" x="120" y="282"/><use href="#pin" x="300" y="356"/><use href="#pin" x="500" y="376"/>
+<g font-family="Outfit, sans-serif" font-weight="600" fill="#1d1a1b">
+<rect x="62" y="206" width="118" height="30" rx="15" fill="#fff"/><text x="121" y="226" text-anchor="middle" font-size="15">Avaré · sede</text>
+<rect x="250" y="282" width="100" height="28" rx="14" fill="#fff"/><text x="300" y="301" text-anchor="middle" font-size="14">Angatuba</text>
+<rect x="442" y="302" width="116" height="28" rx="14" fill="#fff"/><text x="500" y="321" text-anchor="middle" font-size="14">Itapetininga</text>
+</g>
+</svg>
+</div>
+</div>
+</section>
+
+<style>
+.alert{background:var(--card);border-bottom:1px solid var(--line)}
+.alert .wrap{display:flex;gap:18px;align-items:flex-start}
+.alert svg{flex:none;margin-top:2px;color:var(--wine2)}
+.alert p{margin:0;max-width:62em}.alert strong{color:var(--ink)}
+</style>
+<section class="band alert" style="padding-block:22px" aria-label="Aviso de segurança">
+<div class="wrap">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg>
+<p><strong>Atenção ao golpe do falso advogado.</strong> O escritório não pede Pix, depósito ou pagamento de taxas para liberar valores de processos, nem faz cobranças por números desconhecidos. Na dúvida, confirme pelo telefone oficial <strong>(14) 3732-6496</strong>. Você também pode verificar a identidade de qualquer advogado na plataforma ConfirmADV, da OAB.</p>
+</div>
+</section>
+
+<style>
+.areas .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;align-items:end;margin-bottom:36px}
+.areas .head p{margin:0;max-width:30em;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border-top:2px solid var(--wine)}
+.area{padding:26px 26px 30px 0;border-bottom:1px solid var(--line)}
+.grid .area{padding-right:28px}
+.area h3{margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.area h3 svg{flex:none;color:var(--brass)}
+.area p{margin:0 0 10px;color:var(--soft)}
+.area ul{margin:0;padding-left:18px;color:var(--ink);font-size:15.5px}
+.area li{margin:2px 0}
+</style>
+<section class="band areas" id="areas">
+<div class="wrap">
+<div class="head">
+<h2>Áreas de atuação</h2>
+<p>Atuamos na Justiça Estadual e na Justiça Federal, inclusive nos Juizados Especiais, tanto na defesa de quem propõe a ação quanto de quem é processado.</p>
+</div>
+<div class="grid">
+<article class="area">
+<h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Família e Sucessões</h3>
+<p>Questões familiares tratadas com sigilo e equilíbrio, priorizando o acordo sempre que possível.</p>
+<ul><li>Divórcio e dissolução de união estável</li><li>Guarda, convivência e pensão alimentícia</li><li>Inventário, partilha e planejamento sucessório</li></ul>
+</article>
+<article class="area">
+<h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg>Previdenciário</h3>
+<p>Pedidos ao INSS e ações na Justiça Federal para garantir benefícios.</p>
+<ul><li>Aposentadorias e revisões</li><li>Benefício por incapacidade e auxílio-acidente</li><li>BPC/LOAS e pensão por morte</li></ul>
+</article>
+<article class="area">
+<h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg>Cível e Consumidor</h3>
+<p>Contratos, indenizações e conflitos do dia a dia, inclusive fraudes e golpes digitais.</p>
+<ul><li>Ações de indenização</li><li>Contratos e cobranças</li><li>Direito do consumidor e relações bancárias</li></ul>
+</article>
+<article class="area">
+<h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/><path d="M3 13h18"/></svg>Trabalhista</h3>
+<p>Orientação sobre direitos na relação de emprego e na rescisão do contrato.</p>
+<ul><li>Verbas rescisórias e horas extras</li><li>Reconhecimento de vínculo</li><li>Acordos e reclamações trabalhistas</li></ul>
+</article>
+<article class="area">
+<h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7h6z"/><path d="M19 7l-3 7h6z"/></svg>Execução e Cumprimento de Sentença</h3>
+<p>Acompanhamento até o recebimento efetivo do que foi decidido.</p>
+<ul><li>Cumprimento de sentença e execução de títulos</li><li>Penhora e pesquisa de bens</li><li>RPV e precatórios</li></ul>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.team{background:var(--card);border-block:1px solid var(--line)}
+.team h2{margin-bottom:32px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.person{display:grid;grid-template-columns:96px minmax(0,1fr);gap:22px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px}
+.photo{width:96px;height:96px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:600 30px Outfit,sans-serif;letter-spacing:1px}
+.person h3{margin-bottom:4px}
+.oab{font-size:14px;font-weight:600;color:var(--brass);margin:0 0 12px}
+.person p{margin:0;color:var(--soft)}
+.todo{font-size:13.5px;font-style:italic}
+@media(max-width:420px){.person{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band team" id="advogados">
+<div class="wrap">
+<h2>Os advogados</h2>
+<div class="people">
+<article class="person">
+<div class="photo" aria-hidden="true">OM</div>
+<div>
+<h3>Oswaldo Müller de Tarso Pizza</h3>
+<p class="oab">OAB/SP 268.312</p>
+<p>Atua em direito de família, previdenciário, cível, trabalhista e em execuções. Membro do Instituto Brasileiro de Direito de Família (IBDFAM).</p>
+</div>
+</article>
+<article class="person">
+<div class="photo" aria-hidden="true">MA</div>
+<div>
+<h3>Maria Auxiliadora Macedo do Amaral</h3>
+<p class="oab">OAB/SP 269.240</p>
+<p class="todo">Minibiografia a incluir.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px;margin-top:32px;counter-reset:s}
+.step{border-top:2px solid var(--line);padding-top:18px}
+.step b{display:block;font:600 18px Outfit,sans-serif;margin-bottom:6px}
+.step p{margin:0;color:var(--soft)}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;font:600 15px Outfit,sans-serif;margin-bottom:12px}
+</style>
+<section class="band" id="atendimento">
+<div class="wrap">
+<h2>Como funciona o atendimento</h2>
+<div class="steps">
+<div class="step"><span class="num">1</span><b>Entre em contato</b><p>Ligue para o escritório e explique brevemente o assunto. Agendamos um horário para a conversa.</p></div>
+<div class="step"><span class="num">2</span><b>Traga seus documentos</b><p>Documento com foto, CPF, comprovante de endereço e tudo o que tiver sobre o caso: contratos, cartas do INSS, decisões, conversas.</p></div>
+<div class="step"><span class="num">3</span><b>Receba a orientação</b><p>Explicamos as alternativas, os riscos e os próximos passos, em linguagem clara, antes de qualquer decisão.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.posts{background:var(--card);border-block:1px solid var(--line)}
+.posts .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;align-items:end;margin-bottom:28px}
+.posts .head p{margin:0;max-width:32em;color:var(--soft)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.post{display:flex;flex-direction:column;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;text-decoration:none}
+.post:hover{border-color:var(--wine2)}
+.tag{font-size:13px;font-weight:600;color:var(--brass)}
+.post h3{font-size:21px}.post p{margin:0;color:var(--soft)}
+.more{margin-top:auto;font-weight:600;color:var(--wine2)}
+:root[data-theme=dark] .more{color:#e5a3b0}
+.ghost{border-style:dashed;justify-content:center;color:var(--soft)}
+</style>
+<section class="band posts" id="artigos">
+<div class="wrap">
+<div class="head">
+<h2>Artigos</h2>
+<p>Textos para entender seus direitos antes de tomar uma decisão. Conteúdo informativo, que não substitui a análise do seu caso.</p>
+</div>
+<div class="list">
+<a class="post" href="artigos/pensao-pai-no-exterior.html">
+<span class="tag">Família · Pensão alimentícia</span>
+<h3>O pai do meu filho mora no exterior. Ainda posso pedir pensão?</h3>
+<p>Onde a ação é proposta, como o pai é chamado ao processo e o que acontece se ele não pagar.</p>
+<span class="more">Ler artigo →</span>
+</a>
+<div class="post ghost"><p>Novos artigos serão publicados aqui a cada semana.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.media .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2a0b12;color:#fff;display:grid;place-items:center;text-align:center;padding:24px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .play{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;margin:0 auto 14px}
+.video small{opacity:.75}
+.media h2{margin-bottom:14px}.media p{color:var(--soft);margin:0 0 18px}
+.media .btn{background:var(--wine);color:#fff}
+.ig{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);padding-top:clamp(28px,4vw,44px)}
+.ig .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:20px}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:10px}
+.feed div{aspect-ratio:1;border-radius:10px;background:var(--card);border:1px dashed var(--line);display:grid;place-items:center;color:var(--soft);font-size:13px;text-align:center;padding:10px}
+@media(max-width:820px){.media .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band media" id="midia">
+<div class="wrap">
+<div class="video" id="tv">
+<div><div class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div><b>Entrevista à TV Itapê</b><br><small>O vídeo do YouTube aparece aqui no site publicado.</small></div>
+</div>
+<div>
+<span class="tag">Na mídia</span>
+<h2>Entrevistas e participações</h2>
+<p>Participação no programa da TV Itapê, em Itapetininga, falando sobre temas jurídicos de interesse da comunidade.</p>
+<p class="todo" style="margin:0">Link do vídeo a incluir.</p>
+</div>
+</div>
+<div class="wrap ig" style="display:block">
+<div class="head"><h2 style="font-size:28px">No Instagram</h2><a class="btn" style="background:transparent;border-color:var(--line);color:var(--ink)" href="https://www.instagram.com/oswaldomullertp/">Seguir @oswaldomullertp</a></div>
+<div class="feed" id="feed"><div>Últimas publicações do Instagram, atualizadas automaticamente</div><div></div><div></div><div></div></div>
+</div>
+</section>
+
+<style>
+.contact{background:var(--wine);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.contact h2{margin-bottom:16px}.contact p{color:rgba(255,255,255,.85);margin:0 0 24px;max-width:30em}
+.info{display:grid;gap:0;margin:0}
+.info div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.info dt{font-size:14px;color:rgba(255,255,255,.7)}.info dd{margin:0;font-weight:500}
+.info a{text-underline-offset:4px}
+.pending{opacity:.7;font-style:italic;font-weight:400}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}.info div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band contact" id="contato">
+<div class="wrap">
+<div>
+<h2>Contato</h2>
+<p>Atendimento com hora marcada na sede, em Avaré. Para Angatuba e Itapetininga, consulte disponibilidade por telefone.</p>
+<div class="cta">
+<a class="btn" style="background:#fff;color:#6b1c2c" href="tel:+551437326496">Ligar: (14) 3732-6496</a>
+<a class="btn" style="border-color:rgba(255,255,255,.5);color:#fff" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bahia%2C+1571%2C+Avar%C3%A9+-+SP">Abrir no mapa</a>
+</div>
+</div>
+<dl class="info">
+<div><dt>Endereço</dt><dd>Rua Bahia, 1571 · Avaré/SP</dd></div>
+<div><dt>Telefone</dt><dd><a href="tel:+551437326496">(14) 3732-6496</a></dd></div>
+<div><dt>WhatsApp</dt><dd class="pending">número a incluir</dd></div>
+<div><dt>E-mail</dt><dd class="pending">a incluir (sugestão: contato@mmulleradvogados.com.br)</dd></div>
+<div><dt>Horário</dt><dd class="pending">a incluir</dd></div>
+<div><dt>Instagram</dt><dd><a href="https://www.instagram.com/oswaldomullertp/">@oswaldomullertp</a></dd></div>
+</dl>
+</div>
+</section>
+
+<style>
+.foot{background:#2a0b12;color:rgba(255,255,255,.75);font-size:14px;padding-block:28px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.foot p{margin:0}
+</style>
+<footer class="band foot">
+<div class="wrap">
+<p>Macedo Amaral &amp; Müller Piza Advogados · Oswaldo Müller de Tarso Pizza, OAB/SP 268.312 · Maria Auxiliadora Macedo do Amaral, OAB/SP 269.240</p>
+<p>Conteúdo de caráter informativo. © <span id="y">2026</span></p>
+</div>
+</footer>
+
+<script>{const y=document.getElementById('y');if(y)y.textContent=String(new Date().getFullYear());}</script>
+</body>
+</html>
