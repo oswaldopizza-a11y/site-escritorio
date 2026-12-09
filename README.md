@@ -2,5 +2,6 @@
 
 Site institucional publicado em https://mmulleradvogados.com.br (Cloudflare Pages).
 
-- `index.html` – página principal
-- `artigos/` – um arquivo HTML por artigo
+- `public/index.html` – página principal
+- `public/artigos/` – um arquivo HTML por artigo
+- `wrangler.jsonc` – configuração de publicação no Cloudflare
