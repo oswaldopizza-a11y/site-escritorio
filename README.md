@@ -1,4 +1,4 @@
-# Site – Macedo Amaral & Müller Piza Advogados
+# Site – Macedo Amaral & Müller Pizza Advogados
 
 Site institucional publicado em https://mmulleradvogados.com.br (Cloudflare Pages).
 
